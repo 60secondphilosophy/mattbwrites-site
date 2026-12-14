@@ -1,31 +1,14 @@
-import { useEffect, useRef } from "react";
 import NavBar from "@/components/NavBar";
 import { useSEO } from "@/hooks/useSEO";
 
-const FORM_ID = "ccc7621a-ae4d-11f1-ba78-abb5a2ae0730";
+const CHAPTER_URL = "https://dl.bookfunnel.com/1bslza6g3k";
 
 export default function ChapterOne() {
-  const formHost = useRef<HTMLDivElement>(null);
-
   useSEO({
     title: "Read Chapter One of Alex Was Here Free",
     description:
       "Get Summer Undefined, the first chapter of Matt Benjamin's Alex Was Here, delivered free to your inbox.",
   });
-
-  useEffect(() => {
-    if (!formHost.current) return;
-
-    const script = document.createElement("script");
-    script.async = true;
-    script.src = `https://eomail5.com/form/${FORM_ID}.js`;
-    script.dataset.form = FORM_ID;
-    formHost.current.appendChild(script);
-
-    return () => {
-      script.remove();
-    };
-  }, []);
 
   return (
     <div className="min-h-screen" style={{ backgroundColor: "#f0ece0" }}>
@@ -100,19 +83,12 @@ export default function ChapterOne() {
               }}
             >
               Meet Nathan at the beginning of the summer that changes everything.
-              Enter your email and I’ll send you “Summer Undefined,” the opening
+              Sign up on BookFunnel to get “Summer Undefined,” the opening
               chapter of <em>Alex Was Here</em>.
             </p>
-            <div
-              ref={formHost}
-              aria-label="Get the free first chapter of Alex Was Here"
-              style={{
-                backgroundColor: "#f7f2e7",
-                borderRadius: "4px",
-                padding: "1rem",
-                boxShadow: "0 8px 28px rgba(0,0,0,0.3)",
-              }}
-            />
+            <a href={CHAPTER_URL} style={{ color: "#eee8d8", fontWeight: 700 }}>
+              Get Chapter One on BookFunnel →
+            </a>
             <p
               style={{
                 fontFamily: "'Raleway', sans-serif",

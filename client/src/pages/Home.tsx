@@ -249,7 +249,7 @@ export default function Home() {
               Book one of the Alex and Nathan duology
             </p>
             <a
-              href="/chapter-one?utm_source=author_site&utm_medium=homepage&utm_campaign=awh_chapter_one"
+              href="https://dl.bookfunnel.com/1bslza6g3k"
               style={{
                 display: "inline-block",
                 fontFamily: "'Raleway', sans-serif",
